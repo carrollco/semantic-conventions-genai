@@ -1,6 +1,6 @@
 # AI sandbox execution semantics — cross-provider discovery proposal
 
-**Status:** Discussion draft, not an accepted OpenTelemetry specification.  
+**Status:** Discussion draft  
 **Related issue:** [open-telemetry/semantic-conventions-genai#311](https://github.com/open-telemetry/semantic-conventions-genai/issues/311).  
 **Proposed workstream:** Cross-provider execution interoperability.
 
