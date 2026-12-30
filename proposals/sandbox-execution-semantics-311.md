@@ -73,5 +73,3 @@ The desired longer-term result is public adoption by a sandbox provider and an o
 - Is provider execution duration exposed consistently, or should initial coverage rely on a precisely named client-side measurement?
 - When should instrumentations propagate or link identity, especially for asynchronous executions and retries?
 - What sponsorship and review path should apply to a minimal proposal?
-
-**Working note:** AI-assisted drafting using ChatGPT; pending Suman Guha's personal technical review. No experiment has been run and no convention change is implemented by this document.
